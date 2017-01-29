@@ -66,3 +66,9 @@ For example, doing `copycat say -pmn Arraying hello` would show:
 ![Image](http://img.arraying.de/i/dpl6wv42lj.png)
 
 There are many more parameters planned, and this page will be updated!
+
+###Combining Parameters###
+
+Combining parameters is currently possible, however, please be aware of the following:
+
+`-pm` overrides `-pmid` which overrides `-pma`.
