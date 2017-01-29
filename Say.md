@@ -1,5 +1,3 @@
-#Say Command#
-
 Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
 
 A very basic say command would be: `copycat say hello`.
