@@ -9,13 +9,13 @@ However, that's not it. Copycat can do much more than just to say a message.
 The parameters can be put anywhere in the command.
 Here is a list of parameters it has:
 
-Parameter | Description
---- | ---
--d | Deletes the command message.
--s | Executes the message silently.
--pm | Private messages a mention.
--pmid | Private messages a user using an ID.
--pmn | Private messages a user using a name.
+Parameter | Permission | Description
+--- | --- | ---
+-d | None | Deletes the command message. 
+-s | None | Executes the message silently.
+-pm | Mention Everyone | Private messages a mention.
+-pmid | Mention Everyone | Private messages a user using an ID.
+-pmn | Mention Everyone | Private messages a user using a name.
 
 Here is an in depth description of each parameter.
 
