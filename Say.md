@@ -3,8 +3,8 @@
 Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
 
 Here is the table of content.
-* [Basic Usage](#basic_usage)
-* [Introduction To Parameters](#introduction_to_parameters)
+* [Basic Usage](#basic-usage)
+* [Introduction To Parameters](#introduction-to-parameters)
 * [Parameters](#parameters)
   * [-d](#-d)
   * [-s](#-s)
@@ -14,7 +14,7 @@ Here is the table of content.
   * [-pmn](#-pmn)
   * [-c](#-c)
   * [-cid](#-cid)
-* [Combining Parameters](#combining_parameters)
+* [Combining Parameters](#combining-parameters)
 
 #Basic Usage
 
