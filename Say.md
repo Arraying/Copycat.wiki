@@ -11,7 +11,6 @@ Here is the table of content.
   * [-r](#-r)
   * [-pm](#-pm)
   * [-pmid](#-pmid)
-  * [-pmn](#-pmn)
   * [-c](#-c)
   * [-cid](#-cid)
 * [Combining Parameters](#combining-parameters)
@@ -36,7 +35,6 @@ Parameter | Permission | Description
 -r | None | Chooses a random message.
 -pm | Mention Everyone | Private messages mention(s).
 -pmid | Mention Everyone | Private messages a user using an ID.
--pmn | Mention Everyone | Private messages a user using a name.
 -c | Write in channel | Messages mentioned channel(s).
 -cid | Write in channel | Messages channel using an ID.
 
@@ -86,18 +84,6 @@ For example, doing `copycat say -pmid 115134128717955080 hello` would show:
 
 ![Image](http://img.arraying.de/i/927925vyyr.png)
 
-###-pmn
-
-This parameter is identical to `-pm`, as well, except for the fact it requires a username and not a mention. It sends the message to every user with that username (in the guild), ignoring cases. Please note, the name is required to be after the `-pmn` parameter, like: `-pmn <name goes here>`.
-
-For example, doing `copycat say -pmn Arraying hello` would show:
-
-![Image](http://img.arraying.de/i/mackwmlpv0.png)
-
-![Image](http://img.arraying.de/i/dpl6wv42lj.png)
-
-There are many more parameters planned, and this page will be updated!
-
 ###-c
 
 This parameter sends the message to the specified channel. You may specify multiple channels. The mention can be anywhere in the command.
@@ -120,8 +106,10 @@ For example, doing `copycat say -cid 275385174215360512 hello` would show:
 
 #Combining Parameters
 
-Combining parameters is currently possible, however, please be aware of the following:
+Combining parameters is possible. The bot will create a list of channels and users to message. 
 
-`-pm` overrides `-pmid` which overrides `-pma`.
-`-c` overrides `-cid`. 
-All private messages override channels.
+You can add to the users list by using `-pm`, `-pmid` or `-pmn`. 
+
+You can add to the channel list by using `-c` or `-cid`. 
+
+It will then send the message to the entries of both lists. If you have not specified any channels or users, as in, both lists are empty, it will send the message to the current channel. 
