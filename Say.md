@@ -52,7 +52,7 @@ For example, doing `copycat say -d hello` would show:
 
 This parameter executes a command silently, not telling that the command has been executed, and the only message will be in the channel it has sent the message to.
 
-Please note that the message sent message has a reason, it only gets sent once the message has been sent to all channels and/or users successfully. This is great for knowing when that mass message affecting 50 users sent to all of them. If you use this parameter, you can still check the sending status with the queue command.
+Please note that the message sent message has a reason, it only gets sent once the message has been sent to all channels and/or users successfully. This is great for knowing when that mass message affecting 50 users sent to all of them. If you use this parameter, you can still check the sending status with the `copycat queue` command.
 
 For example, doing `copycat say -s hello` whould show:
 
