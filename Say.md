@@ -1,5 +1,7 @@
 #Overview
 
+# PLEASE NOTE THAT ALL PARAMETER PREFIXES HAVE BEEN CHANGED FROM "-" TO "--"! E.G.: "--pmid". AS WELL AS THAT, PLEASE BE AWARE OF THE FACT THAT THIS WIKI IS EXTREMELY OUTDATED (WILL BE UPDATED SOON). FOR SUPPORT GO TO THE SUPPORT GUILD. 
+
 Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
 
 Here is the table of content.
