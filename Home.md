@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 Welcome to the Copycat wiki. If you are unsure about commands, you can read up on them here.
 
-#Commands
+# Commands
 
 * [Eval command](https://github.com/Wiildanimal/Copycat/wiki/Eval)
 * [Help command](https://github.com/Wiildanimal/Copycat/wiki/Help)
