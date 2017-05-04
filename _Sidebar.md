@@ -1,4 +1,4 @@
-# [Home](https://github.com/Wiildanimal/Copycat/wiki)
+## [Home](https://github.com/Wiildanimal/Copycat/wiki)
 
 * **Commands**
 
