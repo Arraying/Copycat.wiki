@@ -12,7 +12,7 @@ If you supply no arguments, it will just show the basic help command.
 
 For example, doing `copycat help` would show:
 
-![Image](http://img.arraying.de/i/p9bked947t.png)
+![Image](http://i.imgur.com/FZfIJ5c.png)
 
 ### Command argument
 
