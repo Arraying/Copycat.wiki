@@ -6,7 +6,7 @@ Welcome to the Copycat wiki. If you are unsure about commands, you can read up o
 
   * [Footer](https://github.com/Wiildanimal/Copycat/wiki/Footer)
   * [Help](https://github.com/Wiildanimal/Copycat/wiki/Help)
-  * Language
+  * [Language](https://github.com/Wiildanimal/Copycat/wiki/Language)
   * [Prefix](https://github.com/Wiildanimal/Copycat/wiki/Prefix)
   * [Queue](https://github.com/Wiildanimal/Copycat/wiki/Queue)
   * [Say](https://github.com/Wiildanimal/Copycat/wiki/Say)
