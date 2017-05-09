@@ -4,10 +4,10 @@ Welcome to the Copycat wiki. If you are unsure about commands, you can read up o
 
 ## Commands
 
-  * Footer
+  * [Footer](https://github.com/Wiildanimal/Copycat/wiki/Footer)
   * [Help](https://github.com/Wiildanimal/Copycat/wiki/Help)
   * Language
-  * Prefix
+  * [Prefix](https://github.com/Wiildanimal/Copycat/wiki/Prefix)
   * [Queue](https://github.com/Wiildanimal/Copycat/wiki/Queue)
   * [Say](https://github.com/Wiildanimal/Copycat/wiki/Say)
   * [Stats](https://github.com/Wiildanimal/Copycat/wiki/Stats)
