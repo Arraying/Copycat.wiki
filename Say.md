@@ -1,30 +1,33 @@
-#Overview
+## PLEASE NOTE THAT ALL PARAMETER PREFIXES HAVE BEEN CHANGED FROM "-" TO "--"! E.G.: "--pmid".
 
-# PLEASE NOTE THAT ALL PARAMETER PREFIXES HAVE BEEN CHANGED FROM "-" TO "--"! E.G.: "--pmid". AS WELL AS THAT, PLEASE BE AWARE OF THE FACT THAT THIS WIKI IS EXTREMELY OUTDATED (WILL BE UPDATED SOON). FOR SUPPORT GO TO THE SUPPORT GUILD. 
+***
+
+# Overview
 
 Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
 
 Here is the table of content.
 * [Basic Usage](#basic-usage)
-* [Introduction To Parameters](#introduction-to-parameters)
 * [Parameters](#parameters)
-  * [-d](#-d)
-  * [-s](#-s)
-  * [-r](#-r)
-  * [-pm](#-pm)
-  * [-pmid](#-pmid)
-  * [-c](#-c)
-  * [-cid](#-cid)
+  * [--d](#--d)
+  * [--s](#--s)
+  * [--r](#--r)
+  * [--pm](#--pm)
+  * [--pmid](#--pmid)
+  * [--pme](#--pme)
+  * [--c](#--c)
+  * [--cid](#--cid)
+  * [--t](#--t)
 * [Combining Parameters](#combining-parameters)
 
-#Basic Usage
+# Basic Usage
 
 A very basic say command would be: `copycat say hello`.
 This would return the following:
 
 ![Image](http://img.arraying.de/i/m3x1o1sgqz.png)
 
-#Introduction To Parameters
+# Parameters
 
 However, that's not it. Copycat can do much more than just to say a message. 
 The parameters can be put anywhere in the command.
@@ -32,88 +35,112 @@ Here is a list of parameters it has:
 
 Parameter | Permission | Description
 --- | --- | ---
--d | None | Deletes the command message. 
--s | None | Executes the message silently.
--r | None | Chooses a random message.
--pm | Mention Everyone | Private messages mention(s).
--pmid | Mention Everyone | Private messages a user using an ID.
--c | Write in channel | Messages mentioned channel(s).
--cid | Write in channel | Messages channel using an ID.
+--d | None | Deletes the command message. 
+--s | None | Executes the message silently.
+--r | None | Chooses a random message.
+--pm | Mention Everyone | Private messages mention(s).
+--pmid | Mention Everyone | Private messages a user using an ID.
+--pme | Mention Everyone | Private messages every user of the server.
+--c | Write in channel | Messages mentioned channel(s).
+--cid | Write in channel | Messages channel using an ID.
+--t | None | Adds a delay to message.
 
-#Parameters
-
-###-d
+### --d
 
 This parameter deletes the original command message.
 
-For example, doing `copycat say -d hello` would show:
+For example, doing `copycat say --d hello` would show:
 
-![Image](http://img.arraying.de/i/ovl0dhcvku.png)
+![Image](http://i.imgur.com/mfq7aR4.png)
 
-###-s###
+(Notice how there is not message shown to execute the command)
 
-This parameter executes a command silently, not telling that the command has been executed, and the only message will be in the channel it has sent the message to.
+### --s
+
+This parameter executes a command silently, meaning it will not be followed by the "I have sent the message." message that would usually follow an executed `say` command.
 
 Please note that the message sent message has a reason, it only gets sent once the message has been sent to all channels and/or users successfully. This is great for knowing when that mass message affecting 50 users sent to all of them. If you use this parameter, you can still check the sending status with the `copycat queue` command.
 
-For example, doing `copycat say -s hello` whould show:
+For example, doing `copycat say --s hello` would show:
 
-![Image](http://img.arraying.de/i/n8cm63si0k.png)
+![Image](http://i.imgur.com/DmLumZ6.png)
 
-###-r
+### --r
 
-This parameter allows randomised replies. It will choose between strings seperated in the message itself, using `;`. You can choose as many random replies as you want to, even just one string works.
+This parameter allows randomized replies. It will choose between strings separated in the message itself, using `;`. You can choose as many random replies as you want to, even just one string works.
 
-For example, doing `copycat say -r go to the gym;play video games` would show:
+For example, doing `copycat say --r 1;2;3;4;5;6` could show:
 
-![Image](http://img.arraying.de/i/7ckb2hr1p2.png)
+![Image](http://i.imgur.com/6IA4ra6.png)
 
-###-pm
+_[Relevant XKCD](https://xkcd.com/221/)_
+
+### --pm
 
 This parameter sends the message as a private message to the specified user. You may specify multiple users. The mention can be anywhere in the command.
 
-For example, doing `copycat say -pm @Arraying hello` would show:
+For example, doing `copycat say --pm @Alecadabra hello` would show:
 
-![Image](http://img.arraying.de/i/zh360b9njs.png)
+![Image](http://i.imgur.com/ZvUA6R3.png)
 
-![Image](http://img.arraying.de/i/ubap6rqfk2.png) 
+And in the private message:
 
-###-pmid
+![Image](http://i.imgur.com/mc5vpWz.png)
 
-This parameter is identical to `-pm`, except for the fact it requires an ID and not a mention. Please note, the ID is required to be after the `-pmid` parameter, like: `-pmid <id goes here>`.
+Note that Copycat also sends a footer message at the end of the PM. You can read more about footers and how to use them [here](https://github.com/Wiildanimal/Copycat/wiki/Footer).
 
-For example, doing `copycat say -pmid 115134128717955080 hello` would show:
+### --pmid
 
-![Image](http://img.arraying.de/i/oskp0ddm9s.png)
+This parameter is identical to `--pm`, except for the fact it requires a user ID and not a mention. Please note, the ID is required to be after the `--pmid` parameter, like: `--pmid <id goes here>`.
 
-![Image](http://img.arraying.de/i/927925vyyr.png)
+For example, doing `copycat say --pmid 175851085456474113 hello` would show:
 
-###-c
+![Image](http://i.imgur.com/02DpdFn.png)
+
+And in the private message:
+
+![Image](http://i.imgur.com/IRgCV7k.png)
+
+### --pme
+
+This parameter is dangerous. It sends a private message to **every** user in the server.
+
+For example, doing `copycat say --pme hello` would, well, PM every user with "hello".
+
+_Sorry, i'm not going to provide a proper example for this one :P_
+
+### --c
 
 This parameter sends the message to the specified channel. You may specify multiple channels. The mention can be anywhere in the command.
 
-For example, doing `copycat say -c #bot-spam Peekaboo!` would show:
+For example, doing `copycat say --c #bot_spam Peekaboo!` would show:
 
-![Image](http://img.arraying.de/i/1496u0yy8r.png)
+![Image](http://i.imgur.com/hLJJ2gn.png)
 
-![Image](http://img.arraying.de/i/6psnsoxhzo.png)
+And in #bot_spam:
 
-###-cid
+![Image](http://i.imgur.com/8qvCBcg.png)
 
-This parameter is identical to `-c`, except for the fact that it requires an ID instead of a mention. Please note, the ID is required to be after the `-cid` parameter, like: `-cid <id goes here>`.
+### --cid
 
-For example, doing `copycat say -cid 275385174215360512 hello` would show:
+This parameter is identical to `--c`, except for the fact that it requires a channel ID instead of a mention. Please note, the ID is required to be after the `--cid` parameter, like: `--cid <id goes here>`.
 
-![Image](http://img.arraying.de/i/vaalto3t0t.png)
+For example, doing `copycat say --cid 282155771506982912 Peekaboo Again!` would show:
 
-![Image](http://img.arraying.de/i/tp2opqr24h.png)
+![Image](http://i.imgur.com/DnUTmdm.png)
 
-#Combining Parameters
+And in the specified channel:
 
-Combining parameters is possible. The bot will create a list of channels and users to message. 
+![Image](http://i.imgur.com/ldBWRht.png)
 
-You can add to the users list by using `-pm`, `-pmid` or `-pmn`. 
+### --t
 
-You can add to the channel list by using `-c` or `-cid`. 
+This parameter creates a delay before copycat sends the message. The delay is in seconds.
 
-It will then send the message to the entries of both lists. If you have not specified any channels or users, as in, both lists are empty, it will send the message to the current channel. 
+For example, doing `copycat say --t 12 hello` would show:
+
+![Example](http://i.imgur.com/czUQgX0.png)
+
+## Combining Parameters
+
+For channel and/or PM parameters, Copycat will create a list of channels and users to message for --c/--cid and --pm/--pmid respectively. It will then send the message to the entries of both lists. If you have not specified any channels or users, as in, both lists are empty, it will send the message to the current channel.
