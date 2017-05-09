@@ -2,7 +2,7 @@
 
 * **Commands**
 
-    * Footer
+    * [Footer](https://github.com/Wiildanimal/Copycat/wiki/Footer)
     * [Help](https://github.com/Wiildanimal/Copycat/wiki/Help)
     * Language
     * [Prefix](https://github.com/Wiildanimal/Copycat/wiki/Prefix)
