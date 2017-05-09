@@ -2,6 +2,8 @@
 
 Welcome to the Copycat wiki. If you are unsure about commands, you can read up on them here. If you're still unsure or would rather have a human help you, feel free to [join this guild](http://guild.arraybot.xyz/).
 
+To find information on a command, choose one from the list below or from the sidebar on the right.
+
 ## Commands
 
   * [Footer](https://github.com/Wiildanimal/Copycat/wiki/Footer)
