@@ -53,7 +53,7 @@ For example, doing `copycat say --d hello` would show:
 
 ![Image](http://i.imgur.com/mfq7aR4.png)
 
-(Notice how there is not message shown to execute the command)
+(Notice how there is no message shown to execute the command)
 
 ### --s
 
