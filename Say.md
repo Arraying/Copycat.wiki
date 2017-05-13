@@ -6,7 +6,7 @@
 
 Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
 
-Here is the table of content.
+Here is a list of content.
 * [Basic Usage](#basic-usage)
 * [Parameters](#parameters)
   * [--d](#--d)
@@ -25,7 +25,7 @@ Here is the table of content.
 A very basic say command would be: `copycat say hello`.
 This would return the following:
 
-![Image](http://img.arraying.de/i/m3x1o1sgqz.png)
+![Image](http://i.imgur.com/OF8c9nL.png)
 
 # Parameters
 
@@ -111,7 +111,7 @@ _Sorry, i'm not going to provide a proper example for this one :P_
 
 ### --c
 
-This parameter sends the message to the specified channel. You may specify multiple channels. The mention can be anywhere in the command.
+This parameter sends the message to the specified channel. You may specify multiple channels. The #channel can be anywhere in the command.
 
 For example, doing `copycat say --c #bot_spam Peekaboo!` would show:
 
