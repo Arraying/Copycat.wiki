@@ -146,6 +146,8 @@ For example, doing `copycat say --t 12 hello` would show:
 
 For channel and/or PM parameters, Copycat will create a list of channels and users to message for --c/--cid and --pm/--pmid respectively. It will then send the message to the entries of both lists. If you have not specified any channels or users, as in, both lists are empty, it will send the message to the current channel.
 
+For Example, `copycat say --c #chat #bot_spam --pm @Arraying @Alecadabra Hello` would send "Hello" in #chat, #bot_spam, and would also PM this to Arraying and Alecadabra.
+
 ## Placeholders
 
 There are a number of placeholders ythat can be used within the say command. These replace the {placeholder} with the specified value.
