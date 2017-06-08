@@ -1,6 +1,6 @@
 Welcome to the Copycat wiki. If you are unsure about commands, you can read up on them here.
 
-To find information on a command, choose one from the list below or from the sidebar on the right.
+To find information on a command, choose one from the table below or from the sidebar on the right.
 
 | Name | Description |
 | --- | --- |
