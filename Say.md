@@ -4,7 +4,7 @@
 
 # Overview
 
-Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more paramaters coming soon.
+Welcome to the say command documentation. Please note that this command is still under heavy development and there will be a lot more parameters coming soon.
 
 Here is a list of content.
 * [Basic Usage](#basic-usage)
@@ -19,6 +19,7 @@ Here is a list of content.
   * [--cid](#--cid)
   * [--t](#--t)
 * [Combining Parameters](#combining-parameters)
+* [Placeholders](#placeholders)
 
 # Basic Usage
 
