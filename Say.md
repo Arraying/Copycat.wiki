@@ -31,8 +31,8 @@ This would return the following:
 # Parameters
 
 However, that's not it. Copycat can do much more than just to say a message. 
-The parameters can be put anywhere in the command.
-Here is a list of parameters it has:
+Parameters are tools to add functionality to the command, and are removed in the actual command message.
+Here is a list of available parameters:
 
 Parameter | Permission | Description
 --- | --- | ---
