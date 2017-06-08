@@ -108,7 +108,7 @@ This parameter is dangerous. It sends a private message to **every** user in the
 
 For example, doing `copycat say --pme hello` would, well, PM every user with "hello".
 
-_Sorry, i'm not going to provide a proper example for this one :P_
+_Sorry, i'm not going to provide a screenshot example for this one :P_
 
 ### --c
 
@@ -150,7 +150,7 @@ For Example, `copycat say --c #chat #bot_spam --pm @Arraying @Alecadabra Hello` 
 
 ## Placeholders
 
-There are a number of placeholders ythat can be used within the say command. These replace the {placeholder} with the specified value.
+There are a number of placeholders that can be used within the say command. These replace the {placeholder} with the specified value.
 
 | Placeholder | Value |
 | --- | --- |
@@ -163,4 +163,4 @@ There are a number of placeholders ythat can be used within the say command. The
 | {guildname} | The name of the guild. |
 | {date} | The current time and date. |
 
-For example, `copycat say Hi, {username}. Welcome to {guildname}.` Would produce (in my case): "Hi, Alecadabra. Welcome to Arraying's Bots.
+For example, `copycat say Hi, {username}. Welcome to {guildname}.` Would produce (in my case): "Hi, Alecadabra. Welcome to Arraying's Bots."
