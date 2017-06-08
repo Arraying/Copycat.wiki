@@ -144,3 +144,18 @@ For example, doing `copycat say --t 12 hello` would show:
 ## Combining Parameters
 
 For channel and/or PM parameters, Copycat will create a list of channels and users to message for --c/--cid and --pm/--pmid respectively. It will then send the message to the entries of both lists. If you have not specified any channels or users, as in, both lists are empty, it will send the message to the current channel.
+
+## Placeholders
+
+There are a number of placeholders ythat can be used within the say command. These replace the {placeholder} with the specified value.
+
+| Placeholder | Value |
+| --- | --- |
+| {user} | A user mention of the user. |
+| {userid} | The ID of the user. |
+| {username} | The username of the user. |
+| {userdiscriminator} | The discriminator of the user. |
+| {guildcount} | The total member count of the guild. |
+| {guildid} | The ID of the guild. |
+| {guildname} | The name of the guild. |
+| {date} | The current time and date. |
