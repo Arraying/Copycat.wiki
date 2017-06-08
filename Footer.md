@@ -21,3 +21,5 @@ If no arguments are supplied, copycat will show the current footer.
 Supply an argument to set the footer. Sending `copycat footer This is a new footer!` would produce:
 
 ![Example](http://i.imgur.com/HHr87kZ.png)
+
+If you do not wish to use a footer, it can be cleared by setting the footer as a new line ("\n"). Eg. `Copycat footer \n`.
