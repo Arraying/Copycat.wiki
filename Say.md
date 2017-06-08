@@ -162,3 +162,5 @@ There are a number of placeholders ythat can be used within the say command. The
 | {guildid} | The ID of the guild. |
 | {guildname} | The name of the guild. |
 | {date} | The current time and date. |
+
+For example, `copycat say Hi, {username}. Welcome to {guildname}.` Would produce (in my case): "Hi, Alecadabra. Welcome to Arraying's Bots.
