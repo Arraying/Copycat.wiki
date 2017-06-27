@@ -17,7 +17,7 @@ These are the currently supported languages for Copycat.
 
 # Syntax
 
-The syntax for the command is `copycat language [new language]
+The syntax for the command is `copycat language [new language]`
 
 ## No Arguments
 
