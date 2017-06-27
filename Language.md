@@ -23,6 +23,8 @@ The syntax for the command is `copycat language [new language]`
 
 If no arguments are supplied, Copycat will return a help message with a list of supported languages.
 
+Eg. `copycat language` would produce:
+
 ![Example](http://i.imgur.com/KicHSn9.png)
 
 ## Setting Languages
